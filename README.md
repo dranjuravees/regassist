@@ -11,10 +11,23 @@ The project has two halves:
 
 In progress.
 
+## Setup
+
+Requires Python 3.11 or later.
+
+```powershell
+git clone https://github.com/dranjuravees/regassist.git
+cd regassist
+python -m venv .venv
+.venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
+copy .env.example .env    # then add your Anthropic API key to .env
+```
+
 ## Roadmap
 
 - [x] Day 1: plan and concepts
-- [ ] Day 2: project setup and first commit
+- [x] Day 2: project setup and first commit
 - [ ] Day 3: first call to Claude
 - [ ] Day 4: chat with memory and a web interface
 - [ ] Day 5: load and chunk PDFs
