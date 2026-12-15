@@ -1,0 +1,17 @@
+# Secrets: never commit the API key
+.env
+
+# Python virtual environment (recreated from requirements.txt)
+.venv/
+
+# Python cache files (generated automatically)
+__pycache__/
+*.pyc
+
+# Downloaded source documents and the generated vector database
+data/*.pdf
+chroma_db/
+
+# Editor and system clutter
+.vscode/
+Thumbs.db
